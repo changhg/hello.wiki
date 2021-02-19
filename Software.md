@@ -23,14 +23,19 @@ Outline
 https://getoutline.org/
 
 PanBaidu
+https://pan.baidu.com/
 
 Putty
+https://www.chiark.greenend.org.uk/~sgtatham/putty/
 
 SPlayer
+https://www.splayer.org/
 
-Treesize
+TreeSize Free
+https://www.jam-software.com/treesize_free
 
 VirtualBox
+https://www.virtualbox.org/
 
 Xunlei
 
