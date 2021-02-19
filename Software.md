@@ -37,6 +37,9 @@ https://rufus.ie/
 SPlayer
 https://www.splayer.org/
 
+SuperSecretary
+https://sourceforge.net/projects/supersecretary/
+
 TreeSize Free
 https://www.jam-software.com/treesize_free
 
