@@ -4,6 +4,9 @@ https://www.7-zip.org/
 ACDSee
 https://www.acdsee.cn/
 
+AllDup
+http://www.alldup.info/
+
 FastCopy
 https://fastcopy.jp/en/
 
