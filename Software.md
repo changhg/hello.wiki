@@ -40,6 +40,9 @@ https://www.jam-software.com/treesize_free
 VirtualBox
 https://www.virtualbox.org/
 
+Visual Studio Subscriptions
+https://my.visualstudio.com/
+
 youtube-dl
 http://ytdl-org.github.io/youtube-dl/index.html
 
