@@ -7,10 +7,6 @@ net stop appidsvc
 
 net stop cryptsvc
 
-
-
-
-
 Ipconfig /flushdns
 
 del /s /q /f "%ALLUSERSPROFILE%\Application Data\Microsoft\Network\Downloader\qmgr*.dat" 
@@ -40,6 +36,7 @@ if exist "%SYSTEMROOT%\system32\Catroot2" (
 
 
 reg delete "HKCU\SOFTWARE\Policies\Microsoft\Windows\WindowsUpdate" /f
+
 reg delete "HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Policies\WindowsUpdate" /f
 
 gpupdate /force
@@ -50,16 +47,24 @@ gpupdate /force
 
 
 netsh winsock reset
+
 netsh winsock reset proxy
 
 sc sdset bits D:(A;;CCLCSWRPWPDTLOCRRC;;;SY)(A;;CCDCLCSWRPWPDTLOCRSDRCWDWO;;;BA)(A;;CCLCSWLOCRRC;;;AU)(A;;CCLCSWRPWPDTLOCRRC;;;PU)
+
 sc sdset wuauserv D:(A;;CCLCSWRPWPDTLOCRRC;;;SY)(A;;CCDCLCSWRPWPDTLOCRSDRCWDWO;;;BA)(A;;CCLCSWLOCRRC;;;AU)(A;;CCLCSWRPWPDTLOCRRC;;;PU)
+
 sc config wuauserv start= auto
+
 sc config bits start= auto 
+
 sc config DcomLaunch start= auto 
 
 
 net start bits
+
 net start wuauserv
+
 net start appidsvc
+
 net start cryptsvc
