@@ -23,3 +23,5 @@ https://docs.microsoft.com/learn/certifications/azure-administrator/
 https://docs.microsoft.com/zh-cn/learn/certifications/azure-security-engineer
 
 https://docs.microsoft.com/zh-cn/learn/certifications/azure-solutions-architect
+
+https://javar.blog.csdn.net/article/details/113864821
