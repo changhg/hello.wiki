@@ -1,8 +1,7 @@
 Welcome to the my wiki!
 
-AliCloud
+[AliCloud](https://github.com/changhg/hello/wiki/AliCloud)
 
 [AWS](https://github.com/changhg/hello/wiki/AWS)
 
-Azure
-
+[Azure](https://github.com/changhg/hello/wiki/Azure)
