@@ -54,4 +54,5 @@ https://www.aws.training/Details/eLearning?id=40768
 AWS 技术专业人士资格认证
 https://www.aws.training/Details/Curriculum?id=50060
 
-
+AWS 合作伙伴培训和认证
+https://aws.amazon.com/cn/partners/training/
