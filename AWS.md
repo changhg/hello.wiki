@@ -45,6 +45,13 @@ https://amazonaws-china.com/partners/training/partner-course-schedule/
 AWS针对Partner的学习路径规划工具，满足不同的角色的要求
 https://pages.awscloud.com/AWS-Partner-Learning-Path-Tool.html
 
- 
+AWS 业务专业人士资格认证
+https://www.aws.training/Details/Curriculum?id=38303
+
+AWS TCO 及云经济学
+https://www.aws.training/Details/eLearning?id=40768
+
+AWS 技术专业人士资格认证
+https://www.aws.training/Details/Curriculum?id=50060
 
 
