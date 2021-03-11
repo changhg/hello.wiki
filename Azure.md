@@ -27,3 +27,5 @@ https://docs.microsoft.com/zh-cn/learn/certifications/azure-solutions-architect
 https://javar.blog.csdn.net/article/details/113864821
 
 https://partneracademy.microsoft.com/
+
+https://www.examtopics.com/exams/microsoft/
